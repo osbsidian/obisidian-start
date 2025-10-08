@@ -1,0 +1,4 @@
+<!-- index.component.html -->
+<a href="assets/sample.txt" download="mon_fichier.txt">
+  Télécharger le fichier
+</a>
