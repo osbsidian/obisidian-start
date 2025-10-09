@@ -1,17 +1,8 @@
 [build]
-  command="ng build"
-  publish="dist/obsidian"
+  command = "ng build --configuration production"
+  publish = "dist/obsidian"
 
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
-
-[[plugins]]
-  package = "netlify-plugin-cypress"
-
-  [plugins.inputs.postBuild]
-    enable = true
-
-  [plugins.inputs]
-    enable = false
